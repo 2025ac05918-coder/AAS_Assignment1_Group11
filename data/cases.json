@@ -1,0 +1,102 @@
+[
+  {
+    "id": "E01",
+    "track": "onboarding",
+    "jd_version": 1,
+    "observed_at": "2026-01-01",
+    "available_at": "2026-01-01",
+    "target": {
+      "sql": 3,
+      "etl": 3,
+      "handoff": 2
+    },
+    "current": {
+      "sql": 2,
+      "etl": 1,
+      "handoff": 0
+    },
+    "feedback": [
+      {
+        "skill": "sql",
+        "score": 2
+      },
+      {
+        "skill": "etl",
+        "score": 1
+      }
+    ],
+    "hours": 6,
+    "shift": "day",
+    "notes": "Resume: SQL analyst. Interview: strong SQL; ETL gap. Week-1: undocumented handoff.",
+    "extra": {
+      "handoff": 2
+    },
+    "source": "resume/interview/JD/Week-1"
+  },
+  {
+    "id": "E02",
+    "track": "promotion",
+    "jd_version": 1,
+    "observed_at": "2026-01-01",
+    "available_at": "2026-01-01",
+    "target": {
+      "sql": 3,
+      "etl": 3,
+      "design": 4,
+      "mentor": 3
+    },
+    "current": {
+      "sql": 3,
+      "etl": 3,
+      "design": 2,
+      "mentor": 1
+    },
+    "feedback": [
+      {
+        "skill": "design",
+        "score": 2
+      },
+      {
+        "skill": "mentor",
+        "score": 1
+      }
+    ],
+    "hours": 6,
+    "shift": "rotational",
+    "notes": "Current JD data engineer; target lead. Appraisal: reliable delivery. 360: coaching gap.",
+    "extra": {},
+    "source": "current/target JD/appraisal/360"
+  },
+  {
+    "id": "E03",
+    "track": "poc",
+    "jd_version": 1,
+    "observed_at": "2026-01-01",
+    "available_at": "2026-01-01",
+    "target": {
+      "sql": 3,
+      "etl": 3,
+      "cloud": 3,
+      "poc": 3
+    },
+    "current": {
+      "sql": 3,
+      "etl": 2,
+      "cloud": 0,
+      "poc": 0
+    },
+    "feedback": [],
+    "hours": 6,
+    "shift": "day",
+    "deadline": "2026-02-01",
+    "notes": "Current stack on-prem SQL; PoC brief: migrate to cloud; KT notes require rollback.",
+    "extra": {},
+    "source": "assignment brief/KT/current stack"
+  },
+  {
+    "id": "E04",
+    "track": "onboarding",
+    "notes": "Synthetic invalid email fake@example.com",
+    "hours": -1
+  }
+]

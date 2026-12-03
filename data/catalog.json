@@ -1,0 +1,118 @@
+[
+  {
+    "id": "sql",
+    "skill": "sql",
+    "hours": 3,
+    "requires": [],
+    "task": "Build and validate a join with duplicate and null checks",
+    "version": 1,
+    "rubric": {
+      "correctness": 40,
+      "reproducibility": 30,
+      "explanation": 30,
+      "pass": 75,
+      "reviewer": "SME assessor"
+    }
+  },
+  {
+    "id": "etl",
+    "skill": "etl",
+    "hours": 4,
+    "requires": [
+      "sql"
+    ],
+    "task": "Implement an idempotent ETL with rejected-record logging",
+    "version": 1,
+    "rubric": {
+      "correctness": 40,
+      "reproducibility": 30,
+      "explanation": 30,
+      "pass": 75,
+      "reviewer": "SME assessor"
+    }
+  },
+  {
+    "id": "handoff",
+    "skill": "handoff",
+    "hours": 2,
+    "requires": [
+      "etl"
+    ],
+    "task": "Demonstrate an incident handoff using the team runbook",
+    "version": 1,
+    "rubric": {
+      "correctness": 40,
+      "reproducibility": 30,
+      "explanation": 30,
+      "pass": 75,
+      "reviewer": "SME assessor"
+    }
+  },
+  {
+    "id": "design",
+    "skill": "design",
+    "hours": 5,
+    "requires": [
+      "etl"
+    ],
+    "task": "Present an architecture decision and trade-off analysis",
+    "version": 1,
+    "rubric": {
+      "correctness": 40,
+      "reproducibility": 30,
+      "explanation": 30,
+      "pass": 75,
+      "reviewer": "SME assessor"
+    }
+  },
+  {
+    "id": "mentor",
+    "skill": "mentor",
+    "hours": 3,
+    "requires": [
+      "design"
+    ],
+    "task": "Lead a peer review with actionable feedback",
+    "version": 1,
+    "rubric": {
+      "correctness": 40,
+      "reproducibility": 30,
+      "explanation": 30,
+      "pass": 75,
+      "reviewer": "SME assessor"
+    }
+  },
+  {
+    "id": "cloud",
+    "skill": "cloud",
+    "hours": 4,
+    "requires": [],
+    "task": "Deploy a sandbox cloud resource with least privilege",
+    "version": 1,
+    "rubric": {
+      "correctness": 40,
+      "reproducibility": 30,
+      "explanation": 30,
+      "pass": 75,
+      "reviewer": "SME assessor"
+    }
+  },
+  {
+    "id": "poc",
+    "skill": "poc",
+    "hours": 5,
+    "requires": [
+      "cloud",
+      "etl"
+    ],
+    "task": "Demonstrate a reproducible cloud data PoC and rollback",
+    "version": 1,
+    "rubric": {
+      "correctness": 40,
+      "reproducibility": 30,
+      "explanation": 30,
+      "pass": 75,
+      "reviewer": "SME assessor"
+    }
+  }
+]
